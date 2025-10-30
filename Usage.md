@@ -94,6 +94,4 @@ Hauptaktionen:
 - Fehler/Feature‑Requests: Öffne ein Issue im GitHub‑Repo unter: https://github.com/PowderK/rd-plan/issues
 - Wichtige Angaben: App‑Version/Build‑Nummer, Betriebssystem, Schritte zur Reproduktion, Screenshots und Logauszüge.
 
----
 
-Wenn du möchtest, erweitere ich diese Bedienungsanleitung mit Screenshots (z. B. der Einteilungsoberfläche), Beispiel‑Workflows (z. B. "Dienstplan für neues Jahr anlegen" Schritt‑für‑Schritt) oder Kurzvideos. Soll ich konkrete Beispiel‑Workflows hinzufügen? 
