@@ -1,6 +1,5 @@
 # RD‑Plan — Benutzeranleitung (Nutzung)
 
-Diese Seite beschreibt, wie die Anwendung genutzt wird — für Anwender/Administratoren. Sie erklärt die wichtigsten Arbeitsabläufe, Beschreibungen der einzelnen Bereiche und häufige Aktionen.
 
 ## Allgemeines
 
